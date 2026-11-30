@@ -6,3 +6,4 @@ load_dotenv()                                              # puts GOOGLE_API_KEY
 llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash")     # create the model; the key is found automatically
 reply = llm.invoke("Say hello in one short sentence.")     # send one question to Gemini
 print(reply.content)                                       # print the answer text
+
